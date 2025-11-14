@@ -1,0 +1,1 @@
+<h1 class="text-amber-700">Page is <span class="text-bold text-lime-300">not found</span></h1>
